@@ -13,15 +13,16 @@
 #include "Bureaucrat.hpp"
 #include <exception>
 
-int main()
+int	main(void)
 {
-    try
-    {
-        Bureaucrat b("zof", 0);
-    }
-    catch(const std::exception &e)
-    {
-        std::cout << "Caught exception: " << std::endl;
-        std::cout << e.what() << std::endl;
-    }
+	try
+	{
+		Bureaucrat b("zof", 1);
+		std::cout << b << std::endl;
+	}
+	catch (const std::exception &e)
+	{
+		std::cout << "Caught exception: ";
+		std::cout << e.what() << std::endl;
+	}
 }

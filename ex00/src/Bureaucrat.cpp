@@ -21,7 +21,6 @@ Bureaucrat::Bureaucrat(std::string name, int grade) : _name(name), _grade(grade)
 {
 	std::cout << "Constructor called!" << std::endl;
 	checkLevel(_grade);
-	// std::cout << "Constructor called!" << std::endl;
 }
 Bureaucrat::Bureaucrat(const Bureaucrat &other) : _name(other._name)
 {
@@ -48,7 +47,7 @@ int Bureaucrat::getGrade() const
 }
 std::ostream &operator<<(std::ostream &out, const Bureaucrat &b)
 {
-	out << b.getName() << ", bureaucrat grade " << b.getGrade() << "." << std::endl;
+	out << b.getName() << ", bureaucrat grade " << b.getGrade() << ".";
 	return (out);
 }
 Bureaucrat &Bureaucrat::operator++(int)
